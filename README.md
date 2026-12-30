@@ -24,18 +24,4 @@
 
 ---
 
-## 🚀 Currently Working On
-
-### 🌳 CanopyWatch(Paused till v2)
-
-Building an AI-powered satellite monitoring platform that detects deforestation using Sentinel-2 imagery and deep learning.
-
-### 📚 Learning
-
-* Go
-* Better system design
-* Deep learning
-
----
-
 > *"I am always doing what I cannot do, in order that I may learn how to do it."* — Pablo Picasso
